@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HomeBoard Dashboard",
+        "description": "Connect Home Assistant to the same HomeBoard backend used by the Roku dashboard.",
+        "data": {
+          "name": "Name",
+          "url": "Dashboard API URL",
+          "scan_interval": "Refresh interval in seconds"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the dashboard endpoint.",
+      "invalid_url": "Enter a full URL starting with http:// or https://."
+    },
+    "abort": {
+      "already_configured": "This dashboard endpoint is already configured."
+    }
+  }
+}

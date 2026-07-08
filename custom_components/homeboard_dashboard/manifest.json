@@ -1,0 +1,10 @@
+{
+  "domain": "homeboard_dashboard",
+  "name": "HomeBoard Dashboard",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/kris-hamade/roku-dashboard",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

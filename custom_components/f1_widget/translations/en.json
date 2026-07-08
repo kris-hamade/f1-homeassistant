@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "F1 Widget",
+        "description": "Connect Home Assistant to the HomeBoard backend and expose only the Formula 1 data.\n\nAfter setup, add this dashboard resource as a JavaScript module:\n/local/community/f1-widget/f1-widget-card.js?v=3\n\nThen add a manual card:\ntype: custom:f1-widget-card\nentity: sensor.f1_widget\ntitle: Formula 1\n\nOptional card settings include show_header, show_country, show_countdown, show_race_name, show_session, show_session_time, show_track_card, show_track_image, show_track_name, show_track_location, show_details, show_circuit, show_location, show_track_stats, show_after_that, show_qualifying, show_qualifying_team, and show_qualifying_time.",
+        "data": {
+          "name": "Name",
+          "url": "Dashboard API URL",
+          "scan_interval": "Refresh interval in seconds"
+        }
+      },
+      "init": {
+        "title": "F1 Widget Card Instructions",
+        "description": "Dashboard resource URL:\n/local/community/f1-widget/f1-widget-card.js?v=3\n\nResource type:\nJavaScript module\n\nManual card YAML:\ntype: custom:f1-widget-card\nentity: sensor.f1_widget\ntitle: Formula 1\n\nExample with optional sections hidden:\ntype: custom:f1-widget-card\nentity: sensor.f1_widget\ntitle: Formula 1\nshow_qualifying: false\nshow_after_that: true\nshow_track_image: true\nshow_details: true\n\nAvailable optional settings:\nshow_header, show_country, show_countdown, show_race_name, show_session, show_session_time, show_track_card, show_track_image, show_track_name, show_track_location, show_details, show_circuit, show_location, show_track_stats, show_after_that, show_qualifying, show_qualifying_team, show_qualifying_time."
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the dashboard endpoint.",
+      "invalid_response": "The endpoint responded, but it did not include F1 data.",
+      "invalid_url": "Enter a full URL starting with http:// or https://."
+    },
+    "abort": {
+      "already_configured": "This dashboard endpoint is already configured."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+DOMAIN = "f1_widget"
+DEFAULT_NAME = "F1 Widget"
+DEFAULT_SCAN_INTERVAL = 300
+CONF_URL = "url"
+CONF_SCAN_INTERVAL = "scan_interval"
